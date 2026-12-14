@@ -60,3 +60,8 @@ footer a{background:var(--lime);color:var(--ink)}
 @media print{html{background:white;font-size:11pt}body{width:auto}nav,img,.actions,footer h2,.intro small:before{display:none}*{color:black!important;background:none!important;border:none!important}.intro,.intro p{width:auto;max-width:none}header,aside,section,footer,article,#work article{padding:7px 0;margin:0}h1{font-size:27pt}h1 br{display:none}h1 br:after{content:" "}h2{font-size:18pt;margin:12px 0}h3,em{font-size:14pt}article{break-inside:avoid;display:grid}small,.tags,.intro p,article p{margin:4px 0}footer a:after{content:attr(href)}footer a{font-size:0}footer a:after{font-size:11pt}#career{break-before:page}}
 @media print{#skills{break-before:page}#skills .tags{font-size:9pt}#skills p{font-size:10pt}h2{break-after:avoid}}
 @media print{header,#work{display:block}.scene{display:none}#work article{display:block;padding:6px 0;margin:0}footer{margin:0}aside div{flex-direction:row}#work p{font-size:10pt}#work h2{margin:10px 0}}
+.portrait{width:90%;max-width:470px;aspect-ratio:1;object-fit:cover;justify-self:center;border-radius:50% 50% 18px 18px;box-shadow:12px 12px 0 #d4eacb}
+@media screen and (min-width:761px){#work{grid-template-columns:1fr 1fr}#work article:first-of-type{justify-content:center;padding:8%}#work .scene{padding:6%}}
+@media screen and (max-width:760px){header{display:flex;flex-direction:column;align-items:start;gap:28px}.portrait{order:-1;width:clamp(135px,36vw,195px);border-radius:50%;box-shadow:6px 6px 0 #d4eacb}#work .scene{margin:0 auto 24px}}
+@media print{.portrait{display:none}}
+.portrait{aspect-ratio:1040/1512;height:auto;max-width:350px;border-radius:22px;background:linear-gradient(145deg,#ecf6ed,#b9e2cf);box-shadow:10px 10px 0 #d4eacb}

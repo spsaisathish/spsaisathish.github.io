@@ -66,3 +66,11 @@ footer a{background:var(--lime);color:var(--ink)}
 @media print{.portrait{display:none}}
 .portrait{aspect-ratio:1040/1512;height:auto;max-width:350px;border-radius:22px;background:linear-gradient(145deg,#ecf6ed,#b9e2cf);box-shadow:10px 10px 0 #d4eacb}
 @media screen{#learning{background:#def3e6;border:0;border-radius:20px;padding:clamp(24px,4vw,52px);margin-top:48px}#learning h2{margin-bottom:28px}#learning article{padding:0}}
+.stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:490px;margin:28px 0 0}
+.stack a{display:flex;align-items:center;gap:10px;padding:11px 12px;background:white;border:1px solid #d3dfd8;border-radius:11px;box-shadow:0 3px 5px #16362706;font-size:1rem;letter-spacing:-.02em}
+.stack a:hover,.stack a:focus-visible{background:#e3f7ed;border-color:var(--green);text-decoration:none}
+.stack svg{flex:none}
+#skills article[id]{scroll-margin-top:24px}
+#skills article:target{background:#def3e6;box-shadow:0 0 0 12px #def3e6;border-radius:6px}
+@media screen and (min-width:761px) and (max-width:1020px),screen and (max-width:470px){.stack{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.stack a{font-size:.94rem;padding:10px 8px;gap:7px}}
+@media print{.stack{display:flex;flex-wrap:wrap;margin:8px 0}.stack a{border:0;padding:0;box-shadow:none}.stack svg{display:none}}

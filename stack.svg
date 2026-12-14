@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 540">
+<defs>
+<linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#024959"/><stop offset=".45" stop-color="#087282" stop-opacity=".55"/><stop offset="1" stop-color="#27fadb" stop-opacity=".65"/></linearGradient>
+<linearGradient id="side"><stop stop-color="#67fff1"/><stop offset=".06" stop-color="#027c86"/><stop offset=".46" stop-color="#073140"/><stop offset=".5" stop-color="#74ffef"/><stop offset=".54" stop-color="#087480"/><stop offset=".9" stop-color="#033140"/><stop offset="1" stop-color="#50ffea"/></linearGradient>
+<pattern id="grid" width="88" height="44" patternUnits="userSpaceOnUse"><path d="M0 22L44 0L88 22L44 44Z" fill="none" stroke="#58ffef" stroke-opacity=".35"/></pattern>
+<radialGradient id="fade"><stop stop-color="white"/><stop offset="1"/></radialGradient>
+<mask id="mask"><ellipse cx="300" cy="270" rx="300" ry="270" fill="url(#fade)"/></mask>
+<filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="14"/></filter>
+<path id="tile" d="M108 124 Q88 114 108 104 L280 18 Q300 8 320 18 L492 104 Q512 114 492 124 L320 210 Q300 220 280 210Z"/>
+<g id="layer" stroke="#84fff1" stroke-width="1.3">
+<use href="#tile" fill="#00f5d5" filter="url(#blur)" opacity=".55"/>
+<path d="M98 114V134Q98 139 108 144L280 230Q300 240 320 230L492 144Q502 139 502 134V114L300 204Z" fill="url(#side)"/>
+<use href="#tile" fill="url(#glass)"/><use href="#tile" fill="url(#grid)"/>
+<use href="#tile" transform="translate(30 11.4) scale(.9)" fill="none" opacity=".5"/>
+</g></defs>
+<rect width="600" height="540" fill="url(#grid)" mask="url(#mask)"/>
+<g stroke="#5fffe5" fill="#64ffea"><path d="M54 201V340L300 463L546 340V201M300 18V510" stroke-dasharray="3 6" fill="none"/><circle cx="54" cy="201" r="4"/><circle cx="546" cy="201" r="4"/><circle cx="300" cy="510" r="4"/></g>
+<use href="#layer" y="255" opacity=".68"/><use href="#layer" y="155" opacity=".84"/><use href="#layer" y="55"/>
+<path d="M262 145L212 170L262 195M338 145L388 170L338 195M317 136L283 204" fill="none" stroke="#ecfffc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
